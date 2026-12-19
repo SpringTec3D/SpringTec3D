@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @SpringTec3D
-- 👀 I’m like Chemistry and IT Security
+- 👀 I like Chemistry and IT Security
 
 <!---
 SpringTec3D/SpringTec3D is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
